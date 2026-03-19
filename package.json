@@ -1,0 +1,7 @@
+{
+  "name": "DrowsyGuard AI",
+  "description": "Real-time drowsiness detection system using computer vision and facial landmark analysis to keep you alert.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
